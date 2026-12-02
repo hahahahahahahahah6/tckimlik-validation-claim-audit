@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tckimlik-validation-claim-audit"
+version = "0.1.0"
+description = "Audit documented Turkish identity-number claims against Python source"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+tckimlik-validation-claim-audit = "tckimlik_validation_claim_audit.audit:main"
+
+[tool.setuptools.packages.find]
+include = ["tckimlik_validation_claim_audit*"]
